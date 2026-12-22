@@ -1,0 +1,32 @@
+# ---------- .NET (api/) ----------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+TestResults/
+*.nupkg
+# Local secrets / overrides
+appsettings.*.local.json
+*.local.json
+
+# ---------- Node (frontend/) ----------
+# frontend/.gitignore covers the Vite/Node specifics
+node_modules/
+.vite/
+
+# ---------- Environment ----------
+.env
+.env.*
+!.env.example
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
